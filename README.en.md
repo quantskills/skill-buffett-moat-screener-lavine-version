@@ -175,3 +175,6 @@ This project is for research and education only. It is not affiliated with Warre
 ## License
 
 [GNU General Public License v3.0](LICENSE)
+
+
+Pandadata compatibility maintenance: [abgyjaguo](https://github.com/abgyjaguo). Existing authorship is retained.
