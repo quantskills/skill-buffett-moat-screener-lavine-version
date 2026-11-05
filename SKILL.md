@@ -7,7 +7,7 @@ quantSkills:
   repository_url: https://github.com/lavine888/skill-buffett-moat-screener
   project_type: skill
   collection: liangshuyuan-q44
-  license: GPL-3.0
+  license: GPL-3.0-only
   category: factor
   tags: [a-share, buffett, fundamental, point-in-time, screener]
   platforms: [claude-code, codex, openclaw]
@@ -117,3 +117,7 @@ The validated 2025-12-31 full SH/SZ 1.2.0 run contains 5,182 symbols. Seventeen 
 Credentials are read from environment variables and removed from the process environment after loading. Never place credentials, raw private data or generated full-market datasets in Git.
 
 This Community Project is for research and education only. It is not an official or verified QUANTSKILLS product and does not constitute investment advice.
+
+## Pandadata compatibility
+
+[Pandadata 1.0.6 compatibility](references/pandadata-compatibility.md) — exact SDK baseline, validation scope, and shared guidance for all supported agent runtimes.
